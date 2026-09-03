@@ -1,0 +1,12 @@
+{
+  "name": "alias-basics",
+  "entry": ".bash_aliases",
+  "shell": "bash",
+  "revision": 1,
+  "groups": {
+    "ls": ["ls", "ll", "la", "l", "lt"],
+    "grep": ["grep", "fgrep", "egrep", "rgrep"],
+    "git": ["gs", "gd", "gds", "gl", "gla", "gb", "gco", "gsw", "gp", "gf", "ga", "gc", "gca"]
+  },
+  "checks": ["bin/alias-lint.sh", "tests/aliases_test.sh"]
+}
